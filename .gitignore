@@ -1,0 +1,10 @@
+build/
+.smoke/
+.DS_Store
+xcuserdata/
+*.xcresult
+*.profraw
+
+# Local release packages belong in GitHub Releases.
+/PortLens-*.zip
+/PortLens-*.dmg
